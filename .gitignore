@@ -1,0 +1,9 @@
+# Local setup notes and SSH credentials
+*.local.md
+.ssh/
+id_ed25519
+id_ed25519_*
+id_rsa
+id_rsa_*
+*.pem
+*.ppk
